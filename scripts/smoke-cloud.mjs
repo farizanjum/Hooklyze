@@ -7,7 +7,10 @@ const request = (path, init) => fetch(new URL(path, base), { signal: AbortSignal
 
 const home = await request("/");
 assert.equal(home.status, 200);
-assert.match(await home.text(), /<title>Hooklyze/);
+const page = await home.text();
+assert.match(page, /<title>Hooklyze/);
+assert.match(page, /name="description"/);
+assert.match(page, /property="og:image" content="https:\/\/hooklyzer\.fariz\.tech\/og\.png"/);
 assert.match(home.headers.get("content-security-policy") || "", /frame-ancestors 'none'/);
 const preview = await request("/og.png", { method: "HEAD" });
 assert.equal(preview.status, 200);

@@ -14,6 +14,13 @@ const json = (body, status = 200, extra = {}) => Response.json(body, { status, h
 } });
 const unavailable = () => json({ error: "Endpoint unavailable." }, 404);
 const wrongMethod = allow => json({ error: "That method isn't available here." }, 405, { Allow: allow });
+const pageHeaders = {
+  "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' https:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+  "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+};
 
 async function readJSON(request) {
   if (request.headers.get("content-type")?.split(";")[0].trim() !== "application/json")
@@ -163,6 +170,10 @@ export default {
     }
     if (operationalRoutes.has(url.pathname)) return env.DB.getByName("hooklyze").fetch(request);
     if (url.pathname.startsWith("/api/") || url.pathname === "/learning") return unavailable();
-    return env.ASSETS.fetch(request);
+    const asset = await env.ASSETS.fetch(request);
+    if (!asset.headers.get("content-type")?.includes("text/html")) return asset;
+    const response = new Response(asset.body, asset);
+    for (const [name, value] of Object.entries(pageHeaders)) response.headers.set(name, value);
+    return response;
   },
 };

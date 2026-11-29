@@ -8,7 +8,7 @@ export default defineConfig({
     compatibilityFlags: ["nodejs_compat", "global_fetch_strictly_public"],
     workersDev: true,
     previewUrls: false,
-    assets: { notFoundHandling: "single-page-application", runWorkerFirst: ["/api/*", "/learning"] },
+    assets: { notFoundHandling: "none", runWorkerFirst: ["/", "/index.html", "/api/*", "/learning"] },
     env: {
       ASSETS: bindings.assets(),
       DB: bindings.durableObject({ worker: "hooklyze", exportName: "HooklyzeStore" }),
