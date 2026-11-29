@@ -21,3 +21,8 @@ data/references.sqlite
 *.pfx
 public/art/film-love-letter.png
 public/art/film-love-letter.webp
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
