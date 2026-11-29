@@ -9,9 +9,9 @@
 
 ## Release workflow
 
-Pull requests and main-branch pushes run the Git secret scan, npm audit, Node tests, and Cloudflare runtime tests. A successful main-branch build can deploy to the production environment and smoke-test the live site. The deployment job uses the repository variable CLOUDFLARE_ACCOUNT_ID and secret CLOUDFLARE_API_TOKEN. The deployment token is scoped to this account. Keep GROQ_API_KEY in the Cloudflare Worker's secret store.
+Pull requests and main-branch pushes run the Git secret scan, npm audit, Node tests, and Cloudflare runtime tests. With CLOUDFLARE_DEPLOY_ENABLED set to true, a successful main-branch build deploys to the production environment and smoke-tests the live site. The deployment job uses the repository variable CLOUDFLARE_ACCOUNT_ID and secret CLOUDFLARE_API_TOKEN. The deployment token is scoped to the production Worker. Keep GROQ_API_KEY in the Cloudflare Worker's secret store.
 
-Generate a local release with npm run build:cloud and run npm run test:cloud to check it. Use the pinned cf version from package.json for deployment.
+Generate a local release with `npm run build:cloud` and run `npm run test:cloud` to check it. Use `npm exec -- cf deploy --prebuilt` with the authenticated Cloudflare account to publish the bundle.
 
 ## Public and restricted routes
 

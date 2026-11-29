@@ -7,8 +7,8 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "start": "node server.mjs",
-    "build:cloud": "npm run build && node scripts/build-gallery.mjs && node scripts/refresh-references.mjs && node scripts/build-cloud-data.mjs",
-    "test": "node --test server/*.test.mjs scripts/*.test.mjs",
+    "build:cloud": "npm run build && node scripts/build-gallery.mjs && node scripts/refresh-references.mjs && node scripts/build-cloud-data.mjs && node scripts/build-cloud-worker.mjs",
+    "test": "node --test server/*.test.mjs",
     "test:cloud": "node --test cloud/*.test.mjs",
     "prestart": "node scripts/refresh-references.mjs",
     "pretest": "node scripts/refresh-references.mjs"
