@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "slash",
+    "date": "2026-09-24",
+    "duration": 61.865,
+    "views": 222523,
+    "directory": "https://www.launchvideo.com/directory/slash",
+    "video": "https://video.twimg.com/amplify_video/2103155182557368320/vid/avc1/960x720/c-yJ0weOXiGi6FUc.mp4?tag=29",
+    "poster": "/art/frames/slash.webp",
+    "company": "Slash",
+    "launch": "Payment Processing",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 7.36,
+        "text": "They bought it. Incredible."
+      },
+      {
+        "start": 7.36,
+        "end": 10.04,
+        "text": "First one of the day and I didn’t have to revenue swap for it."
+      }
+    ],
+    "hookEnd": 10.04,
+    "line": "They bought it. Incredible. First one of the day and I didn’t have to revenue swap for it.",
+    "pattern": "Skit-first",
+    "sector": "Fintech",
+    "take": "The sale wakes him up. Then “revenue swap” gives the celebration a sting. He’s happy somebody actually wanted the thing. That little confession makes the cut to payment processing feel earned.",
+    "read": "The sale wakes him up. Then “revenue swap” gives the celebration a sting. He’s happy somebody actually wanted the thing. That little confession makes the cut to payment processing feel earned.",
+    "fix": "Keep the second sentence attached. If this were for a broader audience, give “revenue swap” a visual beat so the joke lands.",
+    "scores": [
+      4,
+      4,
+      3,
+      5,
+      5,
+      4
+    ],
+    "reasons": [
+      "A real sale is easy to follow. “Revenue swap” is a bit of founder shorthand.",
+      "It matters that today’s first purchase came from a real buyer.",
+      "“First one of the day” gives the sale context. The product and the price are still unknown.",
+      "Why is a normal purchase such a surprise to this guy?",
+      "His reaction and the awkward admission work like two lines in a sketch.",
+      "The admission answers why he celebrated. The payment demo can now pick up the story."
+    ],
+    "terms": [
+      "sale",
+      "payments",
+      "customer",
+      "surprise",
+      "reaction",
+      "dialogue",
+      "transaction",
+      "skit",
+      "fintech",
+      "revenue swap"
+    ],
+    "visual": "A man sleeps beside his phone. A call wakes him up on the couch.",
+    "source": "https://x.com/victorcardenas/status/2103167656102953303",
+    "platform": "X",
+    "productUrl": "https://www.slash.com/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/slash"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2103167656102953303",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2103155182557368320/img/qGR2GWklp3COnP5s.jpg",
+    "posterAt": 1.2,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "reversal",
+        "scenario"
+      ],
+      "cue": "I didn’t have to revenue swap for it.",
+      "move": "Let the character celebrate something ordinary. Make their next admission explain why this particular win came as a surprise.",
+      "caveat": "The joke needs the audience to understand revenue swapping. A viewer outside startup circles could miss the reason for the celebration.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "airtable-hyperagent",
+    "date": "2026-05-22",
+    "duration": 78.528,
+    "views": 14377831,
+    "directory": "https://www.launchvideo.com/directory/airtable-hyperagent",
+    "video": "https://video.twimg.com/amplify_video/2057822237881958400/vid/avc1/1280x720/mxF1keqhtUbxxxn_.mp4?tag=27",
+    "poster": "/art/frames/airtable-hyperagent.webp",
+    "company": "Airtable",
+    "launch": "Hyperagent",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 4.0,
+        "text": "We are betting $10 million on 500 builders."
+      },
+      {
+        "start": 4.0,
+        "end": 8.46,
+        "text": "Why? Because AI is rewriting how every company gets built and run."
+      }
+    ],
+    "hookEnd": 8.46,
+    "line": "We are betting $10 million on 500 builders. Why? Because AI is rewriting how every company gets built and run.",
+    "pattern": "Bold claim",
+    "sector": "Productivity",
+    "take": "Ten million dollars and 500 spots tell you there’s a real decision behind this. The answer to “Why?” is broader. A builder is probably already wondering what gets one of those spots.",
+    "read": "Ten million dollars and 500 spots tell you there’s a real decision behind this. The answer to “Why?” is broader. A builder is probably already wondering what gets one of those spots.",
+    "fix": "Keep the amount and the headcount. Follow “Why?” with the actual thing a selected builder gets to do.",
+    "scores": [
+      5,
+      4,
+      5,
+      4,
+      4,
+      4
+    ],
+    "reasons": [
+      "You can name the backer, the size of the bet and the people it targets.",
+      "The speaker puts a specific investment on the line. The individual builder’s benefit stays open.",
+      "Both the dollar amount and the headcount can be checked.",
+      "The line raises a practical question about who gets picked.",
+      "A funding announcement starts with its two most memorable numbers.",
+      "The reason for the bet arrives, though the offer to builders is still ahead."
+    ],
+    "terms": [
+      "bet",
+      "money",
+      "investment",
+      "builders",
+      "fund",
+      "number",
+      "commitment",
+      "announcement"
+    ],
+    "visual": "The speaker faces the camera as “$10,000,000” fills the foreground.",
+    "source": "https://x.com/howietl/status/2057823823526014990",
+    "platform": "X",
+    "productUrl": "https://www.hyperagent.com/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/airtable-hyperagent"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2057823823526014990",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2057822237881958400/img/NCLPqeqVOXfAUBAU.jpg",
+    "posterAt": 1.8,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "commitment",
+        "question"
+      ],
+      "cue": "betting $10 million on 500 builders",
+      "move": "Give the commitment an amount and a recipient. The audience can ask who qualifies before you get to the announcement.",
+      "caveat": "The figures describe the announced bet. They tell us little about a particular builder’s odds or what each person receives.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "wispr-flow-3",
+    "date": "2026-11-18",
+    "duration": 78.62,
+    "views": 3961782,
+    "directory": "https://www.launchvideo.com/directory/wispr-flow-3",
+    "video": "https://video.twimg.com/amplify_video/2123064550568366080/vid/avc1/1280x720/qpCDyoEuRxwntkxI.mp4?tag=29",
+    "poster": "/art/frames/wispr-flow-3.webp",
+    "company": "Wispr Flow",
+    "launch": "Mobile Notetaker",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 4.16,
+        "text": "Now that I have Wispr Flow’s new mobile Notetaker, I can meet with my clients anywhere."
+      },
+      {
+        "start": 4.16,
+        "end": 6.64,
+        "text": "How do I operate this thing?"
+      }
+    ],
+    "hookEnd": 6.64,
+    "line": "Now that I have Wispr Flow’s new mobile Notetaker, I can meet with my clients anywhere. How do I operate this thing?",
+    "pattern": "Skit-first",
+    "sector": "Productivity",
+    "take": "“Anywhere” sounds like the end of a tidy testimonial. Then the man who just delivered it needs help. The meeting has started and the location is already a problem. Now the film has a scene.",
+    "read": "“Anywhere” sounds like the end of a tidy testimonial. Then the man who just delivered it needs help. The meeting has started and the location is already a problem. Now the film has a scene.",
+    "fix": "Play the boast straight and leave room for the interruption. Explaining the joke in the first line would spend the payoff early.",
+    "scores": [
+      4,
+      3,
+      3,
+      5,
+      5,
+      4
+    ],
+    "reasons": [
+      "The tool and the meeting are clear. “This thing” leans on the shot.",
+      "The speaker needs help in front of a client. The words leave the effect on the meeting open.",
+      "A mobile meeting is concrete. “Anywhere” sets a deliberately wide promise.",
+      "The sudden request for help makes you want to see the setup.",
+      "A straight testimonial flips into a skit on the next breath.",
+      "The interruption delivers the joke. Seeing what the Notetaker contributes still depends on the next shots."
+    ],
+    "terms": [
+      "meeting",
+      "notes",
+      "clients",
+      "anywhere",
+      "testimonial",
+      "mobile",
+      "skit",
+      "reversal"
+    ],
+    "visual": "A man in a shirt and tie holds a phone outdoors. The recording control appears beside him.",
+    "source": "https://x.com/WisprFlow/status/2123068879044046956",
+    "platform": "X",
+    "productUrl": "https://wisprflow.ai/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/wispr-flow-3"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2123068879044046956",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames. Embedded captions confirm Wispr Flow and the word “anywhere.”",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2123064550568366080/img/SafdHT-oE6RFAfJi.jpg",
+    "posterAt": 3.95,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "reversal",
+        "scenario"
+      ],
+      "cue": "How do I operate this thing?",
+      "move": "Let a confident promise stand for a beat, then interrupt it with the exact question that makes the speaker look out of their depth.",
+      "caveat": "The interruption gets a laugh. A mobile meeting still has to show where the note-taking helps.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "merge",
+    "date": "2026-08-18",
+    "duration": 32.533,
+    "views": 526088,
+    "directory": "https://www.launchvideo.com/directory/merge",
+    "video": "https://video.twimg.com/amplify_video/2089726155008204800/vid/avc1/1280x720/hrBDsxHgQUYSwBNn.mp4?tag=29",
+    "poster": "/art/frames/merge.webp",
+    "company": "Merge",
+    "launch": "Merge for Workforce",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 4.8,
+        "text": "Every task your team runs defaults to the most expensive model available."
+      },
+      {
+        "start": 4.8,
+        "end": 11,
+        "text": "Now, with Merge, sync your teams through SCIM, then set a routing policy for each one."
+      }
+    ],
+    "hookEnd": 11,
+    "line": "Every task your team runs defaults to the most expensive model available. Now, with Merge, sync your teams through SCIM, then set a routing policy for each one.",
+    "pattern": "Problem-first",
+    "sector": "Enterprise AI",
+    "take": "“Defaults” is doing a lot here. Nobody had to make a bad decision to run up the bill. The next sentence gives the person who pays it an actual lever to pull.",
+    "read": "“Defaults” is doing a lot here. Nobody had to make a bad decision to run up the bill. The next sentence gives the person who pays it an actual lever to pull.",
+    "fix": "For an IT buyer, keep SCIM. For a mixed audience, let them see a cheap task landing on an expensive model before the acronym arrives.",
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      5
+    ],
+    "reasons": [
+      "An IT buyer can follow the change. SCIM and routing policy narrow the audience.",
+      "The expensive default repeats with every task. The viewer gets a cost mechanism without a bill or usage figure.",
+      "The default and the team policy are both settings a buyer can inspect.",
+      "You learn the basic fix quickly. The interesting question is how it behaves in practice.",
+      "The problem leads straight into a product action.",
+      "Setting a team policy gives a credible next step for fixing the default."
+    ],
+    "terms": [
+      "cost",
+      "team",
+      "expensive",
+      "model",
+      "bill",
+      "defaults",
+      "problem",
+      "routing",
+      "enterprise"
+    ],
+    "visual": "A chat window and model selector introduce the expensive default.",
+    "source": "https://x.com/shensi/status/2089729036948013191",
+    "platform": "X",
+    "productUrl": "https://www.merge.dev/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/merge"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2089729036948013191",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2089726155008204800/img/jhARty5_bQPJ_6am.jpg",
+    "posterAt": 1.5,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "sequence",
+        "contrast"
+      ],
+      "cue": "defaults to the most expensive model available",
+      "move": "Name the setting that causes a repeated expense, then show which control the buyer can change.",
+      "caveat": "The cost difference is part of the pitch. The film gives no workload, bill or measured savings in this opening.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "browserbase",
+    "date": "2026-04-07",
+    "duration": 66.066,
+    "views": 1733381,
+    "directory": "https://www.launchvideo.com/directory/browserbase",
+    "video": "https://video.twimg.com/amplify_video/2041518471046193152/vid/avc1/1280x720/4VF1fHpIylycz7pP.mp4?tag=21",
+    "poster": "/art/frames/browserbase.webp",
+    "company": "Browserbase",
+    "launch": "Browserbase launch",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.14,
+        "text": "What if your agents were as capable as you were?"
+      },
+      {
+        "start": 3.14,
+        "end": 4.56,
+        "text": "The best ones already are."
+      },
+      {
+        "start": 4.56,
+        "end": 10.6,
+        "text": "Enriching leads, testing your app, pulling receipts across hundreds of websites in real time."
+      }
+    ],
+    "hookEnd": 10.6,
+    "line": "What if your agents were as capable as you were? The best ones already are. Enriching leads, testing your app, pulling receipts across hundreds of websites in real time.",
+    "pattern": "Question",
+    "sector": "Developer tools",
+    "take": "The question makes your own work the benchmark. “The best ones already are” would be easy to shrug off. Pulling receipts across hundreds of sites gives you a job to picture.",
+    "read": "The question makes your own work the benchmark. “The best ones already are” would be easy to shrug off. Pulling receipts across hundreds of sites gives you a job to picture.",
+    "fix": "For a tighter cut, pick the one job your buyer recognized and show it running as soon as the answer lands.",
+    "scores": [
+      4,
+      2,
+      4,
+      5,
+      4,
+      5
+    ],
+    "reasons": [
+      "The list makes “capable” understandable even if you have never used Browserbase.",
+      "The tasks suggest saved manual work. The excerpt gives no time, cost or consequence for doing them by hand.",
+      "Testing an app and pulling receipts are recognizable tasks. The scale is explicit.",
+      "The immediate answer makes you want to see an agent pull it off.",
+      "A what-if question earns its place by supplying its own counterexample.",
+      "The tasks pay off the comparison and tee up browser access."
+    ],
+    "terms": [
+      "agent",
+      "browser",
+      "automation",
+      "capability",
+      "question",
+      "imagine",
+      "receipts",
+      "demonstration"
+    ],
+    "visual": "The question builds word by word over an illustrated landscape.",
+    "source": "https://x.com/pk_iv/status/2041518621290266632",
+    "platform": "X",
+    "productUrl": "https://www.browserbase.com/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/browserbase"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2041518621290266632",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2041518471046193152/img/EhFEUvEsSjvl1LrL.jpg",
+    "posterAt": 3.3,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "question",
+        "task"
+      ],
+      "cue": "pulling receipts across hundreds of websites in real time",
+      "move": "Answer a broad capability question with work a listener recognizes. Choose a task they could actually watch the product attempt.",
+      "caveat": "The passage names tasks and scale. Hearing the list cannot establish reliability across hundreds of sites.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "9pm",
+    "date": "2026-09-22",
+    "duration": 52.266,
+    "views": 511095,
+    "directory": "https://www.launchvideo.com/directory/9pm",
+    "video": "https://video.twimg.com/amplify_video/2102451459874750464/vid/avc1/1280x720/mv2viZPwbP2ZQhQu.mp4?tag=29",
+    "poster": "/art/frames/9pm.webp",
+    "company": "9PM",
+    "launch": "9PM launch",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Introducing 9PM. Everyone’s day revealed at 9PM."
+      }
+    ],
+    "hookEnd": 5,
+    "line": "Introducing 9PM. Everyone’s day revealed at 9PM.",
+    "pattern": "Product reveal",
+    "sector": "Consumer social",
+    "take": "The name doubles as the rule. You hear it twice and leave knowing when to come back. “Everyone’s day” leaves just enough room to wonder whose update you’ll see.",
+    "read": "The name doubles as the rule. You hear it twice and leave knowing when to come back. “Everyone’s day” leaves just enough room to wonder whose update you’ll see.",
+    "fix": "Keep the repeated time. One glimpse of what gets revealed would make the rule even easier to picture.",
+    "scores": [
+      4,
+      2,
+      4,
+      4,
+      4,
+      4
+    ],
+    "reasons": [
+      "You can repeat the time and the idea. The exact thing people share comes later.",
+      "Seeing someone’s day feels social, though the words give you little to lose by skipping it.",
+      "The hour is exact and easy to check. What counts as someone’s day remains open.",
+      "“Everyone’s day” makes you picture the people whose updates you want.",
+      "The product name does useful work on its second appearance.",
+      "The reveal supplies the daily rule promised by the name."
+    ],
+    "terms": [
+      "social",
+      "friends",
+      "daily",
+      "routine",
+      "time",
+      "ritual",
+      "introducing",
+      "consumer"
+    ],
+    "visual": "A cyclist crosses the street under the “Introducing 9PM” title.",
+    "source": "https://x.com/fredd/status/2102451487469416861",
+    "platform": "X",
+    "productUrl": "https://9pm.app/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/9pm"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2102451487469416861",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2102451459874750464/img/UcBKKzPJsCA1j_7b.jpg",
+    "posterAt": 0.6,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "repetition"
+      ],
+      "cue": "Everyone’s day revealed at 9PM.",
+      "move": "Use the second mention of the name to teach a rule. The viewer learns when to come back in the same breath.",
+      "caveat": "A fixed hour explains the timing. The viewer still has to guess what people post and who gets to see it.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "agentmail",
+    "date": "2026-10-06",
+    "duration": 59.968,
+    "views": 515746,
+    "directory": "https://www.launchvideo.com/directory/agentmail",
+    "video": "https://video.twimg.com/amplify_video/2107517448308350976/vid/avc1/1280x720/rXYss8lO_vifBxrN.mp4?tag=29",
+    "poster": "/art/frames/agentmail.webp",
+    "company": "AgentMail",
+    "launch": "AgentID",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 2.34,
+        "text": "We just built Sign in with Google for AI agents."
+      },
+      {
+        "start": 2.34,
+        "end": 4.22,
+        "text": "Introducing Agent ID."
+      }
+    ],
+    "hookEnd": 4.22,
+    "line": "We just built Sign in with Google for AI agents. Introducing Agent ID.",
+    "pattern": "Analogy",
+    "sector": "Developer tools",
+    "take": "You can probably picture the sign-in button before the sentence ends. Swap the person clicking it for an agent and you’ve explained the category. The product name has somewhere to land.",
+    "read": "You can probably picture the sign-in button before the sentence ends. Swap the person clicking it for an agent and you’ve explained the category. The product name has somewhere to land.",
+    "fix": "Show the agent actually signing in on the next cut. The analogy has already done the setup.",
+    "scores": [
+      5,
+      2,
+      4,
+      4,
+      5,
+      4
+    ],
+    "reasons": [
+      "A familiar button gives the viewer a picture of what the team built.",
+      "The cost of an agent getting stuck comes later.",
+      "It names one familiar action and a specific new user.",
+      "An agent signing in makes you wonder how the permission works.",
+      "The familiar-thing-for-a-new-user pattern fits in one breath.",
+      "Agent ID gives the familiar sign-in action a new actor and name. The login itself comes later."
+    ],
+    "terms": [
+      "agent",
+      "identity",
+      "login",
+      "authentication",
+      "google",
+      "analogy",
+      "developer",
+      "comparison"
+    ],
+    "visual": "The founder speaks to camera. A Google wordmark appears in the opener.",
+    "source": "https://x.com/haakamaujla/status/2107520017122443267",
+    "platform": "X",
+    "productUrl": "https://agentid.com",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/agentmail"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2107520017122443267",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2107517448308350976/img/oHZyHJXojaViYGc9.jpg",
+    "posterAt": 1.3,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "analogy"
+      ],
+      "cue": "Sign in with Google for AI agents",
+      "move": "Keep the familiar action intact and change the actor. Give the new product its name after the listener can picture the job.",
+      "caveat": "Recognition depends on knowing the sign-in button. The comparison leaves data access and permission details open.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "sideshift",
+    "date": "2026-09-30",
+    "duration": 105.633,
+    "views": 5965133,
+    "directory": "https://www.launchvideo.com/directory/sideshift",
+    "video": "https://video.twimg.com/amplify_video/2105325404961513472/vid/avc1/1280x720/hKx865oA4A7HvdbP.mp4?tag=29",
+    "poster": "/art/frames/sideshift.webp",
+    "company": "SideShift",
+    "launch": "AI creator marketer",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 6.72,
+        "text": "Introducing SideShift, the world’s first autonomous creator marketer that scales brands better than any human ever could."
+      },
+      {
+        "start": 6.72,
+        "end": 8.88,
+        "text": "Shit! I didn’t know we were being filmed."
+      }
+    ],
+    "hookEnd": 8.88,
+    "line": "Introducing SideShift, the world’s first autonomous creator marketer that scales brands better than any human ever could. Shit! I didn’t know we were being filmed.",
+    "pattern": "Bold claim",
+    "sector": "Marketing",
+    "take": "The first sentence is almost too polished to believe. Then the speaker breaks character. That interruption changes how you hear the boast and buys the film room to introduce its AI character.",
+    "read": "The first sentence is almost too polished to believe. Then the speaker breaks character. That interruption changes how you hear the boast and buys the film room to introduce its AI character.",
+    "fix": "Keep the awkward interruption close. Follow it with one piece of work the AI can actually do.",
+    "scores": [
+      3,
+      2,
+      2,
+      5,
+      5,
+      4
+    ],
+    "reasons": [
+      "The category is clear to marketers. “Scales brands” takes some unpacking.",
+      "The comparison invites a human-versus-agent rivalry. The film gives no example of a job lost or a result improved here.",
+      "“Better” leaves the metric open, and “any human” is a steep comparison.",
+      "The abrupt break makes you wonder who is running the scene.",
+      "The script uses a stiff launch announcement as the setup for a character break.",
+      "The interruption lands a comic payoff. The performance claim still needs evidence."
+    ],
+    "terms": [
+      "marketing",
+      "creator",
+      "automation",
+      "bold",
+      "claim",
+      "human",
+      "replace",
+      "comparison",
+      "skit"
+    ],
+    "visual": "A speaker stands in a bright studio with people at work behind him.",
+    "source": "https://x.com/nicholasnlawton/status/2105326434801840513",
+    "platform": "X",
+    "productUrl": "https://sideshift.app/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/sideshift"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2105326434801840513",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2105325404961513472/img/lXWxIh_Aah-DzGak.jpg",
+    "posterAt": 0.3,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "reversal"
+      ],
+      "cue": "I didn’t know we were being filmed.",
+      "move": "Let the pitch sound rehearsed. Break character quickly enough for the audience to hear the polished sentence as part of the joke.",
+      "caveat": "The interrupted take earns a comic payoff. It supplies no benchmark for the claim about beating every human marketer.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "light-anchor",
+    "date": "2026-11-24",
+    "duration": 80.622,
+    "views": 28192,
+    "directory": "https://www.launchvideo.com/directory/light-anchor",
+    "video": "https://video.twimg.com/amplify_video/2125040157535678464/vid/avc1/1280x720/GIOYS5QiL4WamSIz.mp4?tag=29",
+    "poster": "/art/frames/light-anchor.webp",
+    "company": "Light Anchor",
+    "launch": "AI-native consumer brands",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 1.74,
+        "text": "Welcome to the future of abundance."
+      },
+      {
+        "start": 1.74,
+        "end": 4.44,
+        "text": "The factory has unlocked mass production."
+      },
+      {
+        "start": 4.44,
+        "end": 7.56,
+        "text": "The internet has unlocked mass distribution."
+      },
+      {
+        "start": 7.56,
+        "end": 10.22,
+        "text": "AI unlocks mass creation."
+      },
+      {
+        "start": 10.22,
+        "end": 15.02,
+        "text": "We’re Light Anchor, and we are building AI-native P&G."
+      }
+    ],
+    "hookEnd": 15.02,
+    "line": "Welcome to the future of abundance. The factory has unlocked mass production. The internet has unlocked mass distribution. AI unlocks mass creation. We’re Light Anchor, and we are building AI-native P&G.",
+    "pattern": "Analogy",
+    "sector": "Consumer brands",
+    "take": "“Abundance” is a big, foggy word. The factory and the internet give it a shape. By the time you hear “mass creation,” you know where the sentence is going. P&G is the surprise that tells you what they want to build.",
+    "read": "“Abundance” is a big, foggy word. The factory and the internet give it a shape. By the time you hear “mass creation,” you know where the sentence is going. P&G is the surprise that tells you what they want to build.",
+    "fix": "Keep the three repeated beats together. For viewers who don’t recognize P&G, follow the reveal with one consumer brand they can picture.",
+    "scores": [
+      4,
+      2,
+      4,
+      5,
+      5,
+      5
+    ],
+    "reasons": [
+      "The factory and the internet are easy landmarks. The P&G reference assumes some background.",
+      "The scale of the founders’ ambition is clear. The opening gives no particular consequence for a buyer.",
+      "Factories, distribution and P&G are concrete anchors for a very broad thesis.",
+      "The repeated structure makes you wait for the third item and the company behind it.",
+      "Two familiar shifts teach the pattern. The third lets the founders place their bet.",
+      "“AI-native P&G” turns a sweeping history lesson into a specific company ambition."
+    ],
+    "terms": [
+      "abundance",
+      "history",
+      "factory",
+      "internet",
+      "consumer",
+      "analogy",
+      "three beats",
+      "ai",
+      "creation",
+      "thesis"
+    ],
+    "visual": "Two founders introduce the film. A factory, a monitor and shipping containers accompany the repeated phrases.",
+    "source": "https://x.com/lightanchor_ai/status/2125046490376863966",
+    "platform": "X",
+    "productUrl": "https://www.lightanchor.ai",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/light-anchor"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2125046490376863966",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2125040157535678464/img/x97n6HrkhwYyW9O1.jpg",
+    "posterAt": 3.1,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "repetition",
+        "analogy"
+      ],
+      "cue": "AI unlocks mass creation.",
+      "move": "Repeat the same sentence shape with two familiar examples. Put your new claim in the third slot, then say what you intend to build.",
+      "caveat": "P&G is a compact reference for a consumer-goods audience. Without that background, the company ambition stays abstract.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "1password-for-agents",
+    "date": "2026-10-22",
+    "duration": 39,
+    "views": 1865513,
+    "directory": "https://www.launchvideo.com/directory/1password-for-agents",
+    "video": "https://video.twimg.com/amplify_video/2113261681253998593/vid/avc1/1280x720/zHKKeVe7lj-jS9x7.mp4?tag=16",
+    "poster": "/art/frames/1password-for-agents.webp",
+    "company": "1Password",
+    "launch": "1Password for Agents",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.26,
+        "text": "Your AI agents need access, not your passwords."
+      },
+      {
+        "start": 3.26,
+        "end": 9.02,
+        "text": "1Password for Agents unlocks a safer way for your personal agents to log in to complete tasks,"
+      },
+      {
+        "start": 9.02,
+        "end": 12.9,
+        "text": "so you can organize a cozy night in or a memorable night out."
+      }
+    ],
+    "hookEnd": 12.9,
+    "line": "Your AI agents need access, not your passwords. 1Password for Agents unlocks a safer way for your personal agents to log in to complete tasks, so you can organize a cozy night in or a memorable night out.",
+    "pattern": "Problem-first",
+    "sector": "Security",
+    "take": "“Access” and “passwords” sound interchangeable until this line pulls them apart. The dinner plans make the security idea feel ordinary, although we still need to see what the agent actually does.",
+    "read": "“Access” and “passwords” sound interchangeable until this line pulls them apart. The dinner plans make the security idea feel ordinary, although we still need to see what the agent actually does.",
+    "fix": "Show a real sign-in immediately after the opening contrast. Let the dinner plans give that action a purpose.",
+    "scores": [
+      5,
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "reasons": [
+      "An agent needs to log in while the password stays private. That is easy to repeat.",
+      "The words identify a password someone wants to protect. The harm from sharing it is implied.",
+      "A sign-in is specific. “Safer” still needs a demonstration.",
+      "The distinction raises a natural question about how access works.",
+      "A tight contrast introduces an otherwise technical feature.",
+      "The next sentence names the tool and gives the private sign-in a purpose."
+    ],
+    "terms": [
+      "password",
+      "access",
+      "security",
+      "agent",
+      "identity",
+      "privacy",
+      "login",
+      "contrast"
+    ],
+    "visual": "A swarm of robot icons gives way to a password field and a connection between an agent and 1Password.",
+    "source": "https://x.com/1Password/status/2113276767582498943",
+    "platform": "X",
+    "productUrl": "https://1password.com",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/1password-for-agents"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2113276767582498943",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/media/HVPQXrgW4AEL7SU.jpg",
+    "posterAt": 3.0,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "contrast",
+        "task"
+      ],
+      "cue": "Your AI agents need access, not your passwords.",
+      "move": "Separate the job someone needs to do from the sensitive thing they usually hand over. That distinction can introduce a technical feature in plain language.",
+      "caveat": "The sign-in claim is clear. These lines offer no threat model or comparison that establishes how much safer it is.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "beehiiv",
+    "date": "2026-10-15",
+    "duration": 65.533,
+    "views": 10183,
+    "directory": "https://www.launchvideo.com/directory/beehiiv",
+    "video": "https://video.twimg.com/amplify_video/2110724278316679168/vid/avc1/1280x720/1VqckZJspb-V4ZC-.mp4?tag=29",
+    "poster": "/art/frames/beehiiv.webp",
+    "company": "beehiiv",
+    "launch": "Native integrations",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 4.32,
+        "text": "With beehiiv’s native integrations, your newsletter doesn’t live on an island."
+      },
+      {
+        "start": 4.32,
+        "end": 9.12,
+        "text": "Instead, you can connect it to the rest of your tech stack in just a few clicks."
+      }
+    ],
+    "hookEnd": 9.12,
+    "line": "With beehiiv’s native integrations, your newsletter doesn’t live on an island. Instead, you can connect it to the rest of your tech stack in just a few clicks.",
+    "pattern": "Analogy",
+    "sector": "Marketing",
+    "take": "A newsletter on an island is an easy picture. “The rest of your tech stack” blurs it again. One real connection, like sending a subscriber into a CRM, would make the promise stick.",
+    "read": "A newsletter on an island is an easy picture. “The rest of your tech stack” blurs it again. One real connection, like sending a subscriber into a CRM, would make the promise stick.",
+    "fix": "Bring the first named integration forward. Show a subscriber move from one tool to the other.",
+    "scores": [
+      4,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "reasons": [
+      "The island image explains the old problem. “Tech stack” asks for a little software vocabulary.",
+      "Isolation sounds inconvenient. The line leaves the actual lost work unstated.",
+      "“A few clicks” gives a sense of effort, but no integration has been named yet.",
+      "You may want to know whether your own tools connect.",
+      "The island metaphor gives the integration announcement a visual starting point.",
+      "The second sentence translates the picture into a concrete connection."
+    ],
+    "terms": [
+      "newsletter",
+      "integration",
+      "marketing",
+      "workflow",
+      "connect",
+      "stack",
+      "analogy"
+    ],
+    "visual": "The beehiiv mark starts alone before other software logos appear around it.",
+    "source": "https://x.com/denk_tweets/status/2110724497653604677",
+    "platform": "X",
+    "productUrl": "https://beehiiv.com",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/beehiiv"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2110724497653604677",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2110724278316679168/img/Lb738ZveXEtz8TUU.jpg",
+    "posterAt": 1.4,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "analogy"
+      ],
+      "cue": "your newsletter doesn’t live on an island",
+      "move": "Give a familiar image to the existing problem, then translate it into the operation someone wants to perform.",
+      "caveat": "A few clicks is a broad effort claim. The spoken opening leaves out the destination app and what actually moves.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "replit",
+    "date": "2026-10-31",
+    "duration": 81.792,
+    "views": 18147,
+    "directory": "https://www.launchvideo.com/directory/replit",
+    "video": "https://video.twimg.com/amplify_video/2116309229372141568/vid/avc1/1280x720/v_mnuzu2PoqDsivU.mp4?tag=29",
+    "poster": "/art/frames/replit.webp",
+    "company": "Replit",
+    "launch": "Replit for Government",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.86,
+        "text": "What do you think our impact could be in government?"
+      },
+      {
+        "start": 3.86,
+        "end": 12.58,
+        "text": "They have great mission goals, but I think sometimes creating the tools they need to achieve that goal is lacking."
+      }
+    ],
+    "hookEnd": 12.58,
+    "line": "What do you think our impact could be in government? They have great mission goals, but I think sometimes creating the tools they need to achieve that goal is lacking.",
+    "pattern": "Question",
+    "sector": "Public sector",
+    "take": "It sounds like a conversation you walked into. The answer points to a gap between a public mission and the software behind it, but it takes a while to get beyond “goals” and “tools.”",
+    "read": "It sounds like a conversation you walked into. The answer points to a gap between a public mission and the software behind it, but it takes a while to get beyond “goals” and “tools.”",
+    "fix": "Let the interviewee name one government service whose team needs a better tool. Then ask what changes for the person using it.",
+    "scores": [
+      3,
+      2,
+      2,
+      3,
+      3,
+      2
+    ],
+    "reasons": [
+      "The public-sector audience is clear. The specific software job stays broad.",
+      "The answer describes a tools gap. It leaves the consequence for an agency, employee or resident open.",
+      "“Goals” and “tools” leave the viewer without a concrete example.",
+      "An open question invites an answer. The answer leaves the same practical question hanging.",
+      "The interview format makes the exchange feel conversational.",
+      "The response repeats the broad premise. A service or task would give the next shot a concrete question to answer."
+    ],
+    "terms": [
+      "government",
+      "public",
+      "interview",
+      "question",
+      "software",
+      "mission",
+      "tools"
+    ],
+    "visual": "The government title gives way to two seated speakers and an audience.",
+    "source": "https://x.com/amasad/status/2116341851825287476",
+    "platform": "X",
+    "productUrl": "https://replit.com/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/replit"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2116341851825287476",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2116309229372141568/img/6Ym5YXJl8bHqoiG9.jpg",
+    "posterAt": 4.5,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "question"
+      ],
+      "cue": "What do you think our impact could be in government?",
+      "move": "Use an interview question when the speaker can answer from experience. Ask about a particular job so the answer has somewhere concrete to go.",
+      "caveat": "The exchange stays at the level of missions and tools. Its conversational tone carries further than the detail of the answer.",
+      "recommendedExample": false
+    }
+  },
+  {
+    "id": "elevenlabs-studio4",
+    "date": "2026-09-21",
+    "duration": 65.685,
+    "views": 352720,
+    "directory": "https://www.launchvideo.com/directory/elevenlabs-studio4",
+    "video": "https://video.twimg.com/amplify_video/2102078440375717888/vid/avc1/1280x720/nkZJ2M_v_FsO4YVR.mp4?tag=29",
+    "poster": "/art/frames/elevenlabs-studio4.webp",
+    "company": "ElevenLabs",
+    "launch": "Studio 4.0",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Introducing Studio 4.0."
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "text": "Every tool you need in one place, so you can always stay in focus."
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "text": "Describe the scene you want, then generate."
+      }
+    ],
+    "hookEnd": 16,
+    "line": "Introducing Studio 4.0. Every tool you need in one place, so you can always stay in focus. Describe the scene you want, then generate.",
+    "pattern": "Product reveal",
+    "sector": "Creative tools",
+    "take": "A version number means more to existing users than strangers. “Describe the scene” is where the pitch clicks. You finally know what your hands would do in this studio.",
+    "read": "A version number means more to existing users than strangers. “Describe the scene” is where the pitch clicks. You finally know what your hands would do in this studio.",
+    "fix": "Get to the first instruction sooner. A viewer can understand the workspace by watching one scene come together.",
+    "scores": [
+      4,
+      2,
+      3,
+      4,
+      4,
+      4
+    ],
+    "reasons": [
+      "The first action explains what kind of studio this is.",
+      "Switching between tools sounds annoying. The words leave the cost modest.",
+      "The scene-generation instruction gives the broad “every tool” claim one example.",
+      "Imagining and generating a scene raises a question about what the output will look like.",
+      "A product reveal moves into a short instruction at a sensible moment.",
+      "The instruction gives the viewer a first test of the workspace."
+    ],
+    "terms": [
+      "creative",
+      "studio",
+      "video",
+      "generation",
+      "workspace",
+      "version",
+      "product reveal",
+      "focus"
+    ],
+    "visual": "Mountain footage and a climber open the film before the editing workspace appears.",
+    "source": "https://x.com/ElevenLabs/status/2102078511775424801",
+    "platform": "X",
+    "productUrl": "https://elevenlabs.io/",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/elevenlabs-studio4"
+    ],
+    "snapshot": "2026-11-24",
+    "statsUrl": "https://api.fxtwitter.com/status/2102078511775424801",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with the directory transcript and opening frames.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2102078440375717888/img/a12dOLuvhoi6I6kp.jpg",
+    "posterAt": 3.0,
+    "embedUrl": null,
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "task",
+        "demonstration"
+      ],
+      "cue": "Describe the scene you want, then generate.",
+      "move": "Give the viewer the first instruction they would type or follow. That action makes a big workspace announcement easier to understand.",
+      "caveat": "One action gives the studio a use case. It cannot establish that every tool a creator needs is in the workspace.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "synphony-launch-86eb78",
+    "date": "2026-05-22",
+    "duration": 53.847007,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/synphony-launch-86eb78",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQEmugGd1qA6hA/mp4-640p-30fp-crf28/B56Z5QyJogGgBk-/0/1779471790766?e=2147483647&v=beta&t=hhD1KkJOMrAKxFro_qcKuJitUmGKK_Dt4WOufF78s7Q",
+    "poster": "/art/frames/synphony-launch-86eb78.webp",
+    "company": "Synphony",
+    "launch": "Strawberry-picking robots",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.48,
+        "text": "Synphony, we’re bringing robots into the real world."
+      },
+      {
+        "start": 3.48,
+        "end": 5.88,
+        "text": "Starting with strawberries."
+      },
+      {
+        "start": 5.88,
+        "end": 8.48,
+        "text": "It’s a $3 billion industry in California alone."
+      },
+      {
+        "start": 8.48,
+        "end": 12.26,
+        "text": "And this year, 25% of crops are wasted due to labor shortage."
+      }
+    ],
+    "hookEnd": 12.26,
+    "line": "Synphony, we’re bringing robots into the real world. Starting with strawberries. It’s a $3 billion industry in California alone. And this year, 25% of crops are wasted due to labor shortage.",
+    "pattern": "Broad-to-specific",
+    "sector": "Robotics",
+    "take": "“The real world” could mean anything. “Strawberries” gives the robot a job you can imagine immediately. The market and crop-loss figures then explain why someone would buy the machine.",
+    "read": "“The real world” could mean anything. “Strawberries” gives the robot a job you can imagine immediately. The market and crop-loss figures then explain why someone would buy the machine.",
+    "fix": "Cut to the berry being picked on “strawberries.” Let a viewer see the job before the market-size claim lands.",
+    "scores": [
+      5,
+      5,
+      5,
+      4,
+      5,
+      4
+    ],
+    "reasons": [
+      "A robot in a strawberry field is an easy image to carry away.",
+      "The speaker puts a lost harvest on the table.",
+      "A crop, a state, a market figure and a loss claim give the viewer details to check.",
+      "“Starting with strawberries” raises a precise question. The two market figures answer why the crop matters before we see the machine at work.",
+      "The move from robotics at large to a single berry gives the opening shape.",
+      "The figures explain the choice of crop. The machine still has to show it can pick one."
+    ],
+    "terms": [
+      "robot",
+      "farm",
+      "strawberry",
+      "crop",
+      "labor",
+      "hardware",
+      "field",
+      "market size"
+    ],
+    "visual": "A Synphony wordmark gives way to robots and a founder standing in a field.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463645609103765504",
+    "platform": "LinkedIn",
+    "productUrl": "https://www.synphony.co/",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/synphony-launch-86eb78"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQEmugGd1qA6hA/videocover-high/B56Z5QyJogGgBM-/0/1779471786503?e=2147483647&v=beta&t=SH3vHEsuorxzPKak19zY4JbnHp1p2ZMHbB3vY8U413I",
+    "posterAt": 7.4,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463645609103765504?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "narrowing"
+      ],
+      "cue": "Starting with strawberries.",
+      "move": "Move from the whole industry to one physical thing. The viewer can now imagine a particular machine doing a particular job.",
+      "caveat": "The market value and crop-loss percentage are the speaker’s claims. This excerpt does not verify them or establish harvesting performance.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "aquashield-launch-177f95",
+    "date": "2026-05-21",
+    "duration": 44.885011,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/aquashield-launch-177f95",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQF833OrU-Fxsg/mp4-720p-30fp-crf28/B56Z5JULRKJcCA-/0/1779346513079?e=2147483647&v=beta&t=iJ6kuC4QsqsZHD9dsehSpggOJLrQg_r_X6HRc9Ryijk",
+    "poster": "/art/frames/aquashield-launch-177f95.webp",
+    "company": "AquaShield",
+    "launch": "Water leak detection",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "You don’t know this yet, but somewhere in one of your buildings, a water disaster is already forming."
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "text": "It starts small. A crack. A pinhole."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Weeks pass, the damage compounds, and by the time it’s visible, it’s already a six-figure event."
+      }
+    ],
+    "hookEnd": 16,
+    "line": "You don’t know this yet, but somewhere in one of your buildings, a water disaster is already forming. It starts small. A crack. A pinhole. Weeks pass, the damage compounds, and by the time it’s visible, it’s already a six-figure event.",
+    "pattern": "Problem-first",
+    "sector": "Property tech",
+    "take": "The pinhole is the detail that makes the threat believable. You can picture something that tiny hiding behind a wall. By the time the bill arrives, the film has given the damage weeks to grow.",
+    "read": "The pinhole is the detail that makes the threat believable. You can picture something that tiny hiding behind a wall. By the time the bill arrives, the film has given the damage weeks to grow.",
+    "fix": "Keep the pinhole and the time jump. The next shot should show the earliest signal a building manager could act on.",
+    "scores": [
+      5,
+      5,
+      5,
+      4,
+      5,
+      5
+    ],
+    "reasons": [
+      "A building owner can follow the leak from its start to visible damage.",
+      "A six-figure repair gives the delay a consequence.",
+      "The crack, the weeks and the size of the bill make the risk concrete.",
+      "The viewer can ask how to spot the pinhole early. The narration has already answered what happens if it grows.",
+      "A quiet physical detail lets the warning build without starting at full volume.",
+      "The growing leak pays off the first warning and sets up early detection."
+    ],
+    "terms": [
+      "water",
+      "leak",
+      "building",
+      "property",
+      "risk",
+      "maintenance",
+      "cost",
+      "damage",
+      "problem"
+    ],
+    "visual": "The camera moves from a building façade and occupied office to a pipe behind the walls.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463119864329568256",
+    "platform": "LinkedIn",
+    "productUrl": "https://aquashieldai.com",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/aquashield-launch-177f95"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQF833OrU-Fxsg/videocover-high/B56Z5JULRKJcBQ-/0/1779346496276?e=2147483647&v=beta&t=BpNDw-dXAjaoDblXL-FEDDK6l6g2AqgrNGW78EWeQYY",
+    "posterAt": 11.1,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463119864329568256?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "sequence",
+        "symptoms"
+      ],
+      "cue": "A crack. A pinhole. Weeks pass, the damage compounds",
+      "move": "Start where the problem is still small. Give it enough time to grow before naming the bill, so the consequence follows from a scene.",
+      "caveat": "The six-figure event is a narrated scenario. A given building’s risk, repair bill and detection lead time would need separate evidence.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "allowance-launch-c1c108",
+    "date": "2026-05-22",
+    "duration": 119.252993,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/allowance-launch-c1c108",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQE9WZFtNrhvCg/mp4-720p-30fp-crf28/B56Z5OR3NeHsB8-/0/1779429796759?e=2147483647&v=beta&t=Fmm6lnPaqpa1LBREREsfIVM2xorHbz44SYMSGakbVFE",
+    "poster": "/art/frames/allowance-launch-c1c108.webp",
+    "company": "Allowance",
+    "launch": "Agent checkout",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 5.66,
+        "text": "For the last 20 years, humans have collectively tapped or clicked over 10 trillion times just to buy things online."
+      },
+      {
+        "start": 5.66,
+        "end": 7.86,
+        "text": "And honestly, it’s way too much work."
+      },
+      {
+        "start": 7.86,
+        "end": 12.36,
+        "text": "AI helped us figure out what to buy, but it couldn’t actually do the checkout for us."
+      }
+    ],
+    "hookEnd": 12.36,
+    "line": "For the last 20 years, humans have collectively tapped or clicked over 10 trillion times just to buy things online. And honestly, it’s way too much work. AI helped us figure out what to buy, but it couldn’t actually do the checkout for us.",
+    "pattern": "Problem-first",
+    "sector": "Fintech",
+    "take": "Ten trillion clicks is a lot to picture. “Do the checkout for us” brings it back to the one click you still have to make. Now you understand what the agent is missing.",
+    "read": "Ten trillion clicks is a lot to picture. “Do the checkout for us” brings it back to the one click you still have to make. Now you understand what the agent is missing.",
+    "fix": "Keep the checkout sentence within one breath of the big number. It tells a buyer why those clicks matter.",
+    "scores": [
+      5,
+      3,
+      5,
+      4,
+      4,
+      5
+    ],
+    "reasons": [
+      "Anyone who has bought something online can picture the last step.",
+      "The speaker names repeated checkout effort. The total is striking, but an individual buyer’s time and cost stay unquantified.",
+      "The speaker gives a time span, an estimated click count and a named checkout step.",
+      "You want to see how an agent will handle payment.",
+      "A giant aggregate becomes more persuasive when it lands on a familiar chore.",
+      "The final sentence identifies the precise gap the payment tool can fill."
+    ],
+    "terms": [
+      "payments",
+      "checkout",
+      "shopping",
+      "agent",
+      "clicks",
+      "friction",
+      "online",
+      "fintech"
+    ],
+    "visual": "A founder in a green shirt addresses the camera. A laptop checkout appears between shots.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463469166252015616",
+    "platform": "LinkedIn",
+    "productUrl": "https://useallowance.com/",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/allowance-launch-c1c108"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQE9WZFtNrhvCg/videocover-high/B56Z5OR3NeHsBM-/0/1779429782317?e=2147483647&v=beta&t=P6nJ2wSLPvHnFZnjtMQVZHoLRwfGr3BdNYzc9D6WbO0",
+    "posterAt": 3.2,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463469166252015616?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "contrast",
+        "narrowing"
+      ],
+      "cue": "AI helped us figure out what to buy, but it couldn’t actually do the checkout for us.",
+      "move": "Put two neighboring steps in the same sentence. The step the buyer still has to do becomes the job for the product.",
+      "caveat": "The 10-trillion-click figure is an estimate in the film. The checkout distinction works even if the viewer sets that number aside.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "id": "hessian-launch-5dfdce",
+    "date": "2026-05-22",
+    "duration": 75.07,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/hessian-launch-5dfdce",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQE4pbCXqWOb1A/mp4-640p-30fp-crf28/B56Z5QS.e7GoBk-/0/1779463620829?e=2147483647&v=beta&t=ZzajLQwrEj8RqSuuiWaxw2NCM72Q8NzFZqukW6INLPU",
+    "poster": "/art/frames/hessian-launch-5dfdce.webp",
+    "company": "Hessian",
+    "launch": "AI-native work platform",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.84,
+        "text": "Every knowledge worker is about to operate like a team of a hundred."
+      },
+      {
+        "start": 3.84,
+        "end": 7.16,
+        "text": "Hessian is the platform for AI-native work."
+      },
+      {
+        "start": 7.16,
+        "end": 11.54,
+        "text": "It allows for agentic systems to be built, deployed and monitored."
+      }
+    ],
+    "hookEnd": 11.54,
+    "line": "Every knowledge worker is about to operate like a team of a hundred. Hessian is the platform for AI-native work. It allows for agentic systems to be built, deployed and monitored.",
+    "pattern": "Bold claim",
+    "sector": "Enterprise AI",
+    "take": "A team of a hundred is a big picture. “Built, deployed and monitored” changes the audience halfway through. An engineer may lean in. An operations lead may still be waiting to hear which hundred things get done.",
+    "read": "A team of a hundred is a big picture. “Built, deployed and monitored” changes the audience halfway through. An engineer may lean in. An operations lead may still be waiting to hear which hundred things get done.",
+    "fix": "Put one worker and one job in the next sentence. Give the headcount comparison a task someone could watch.",
+    "scores": [
+      3,
+      2,
+      2,
+      4,
+      2,
+      3
+    ],
+    "reasons": [
+      "The ambition reads clearly. “Agentic systems” makes the mechanism less accessible.",
+      "Working like a larger team suggests a benefit. No delay, workload or consequence for the worker is named.",
+      "A hundred supplies a headcount. The two sides of the comparison have no common task or performance measure.",
+      "The size of the comparison makes you want proof.",
+      "The category reveal pivots away from the worker introduced in the first line.",
+      "The build process gives a mechanism, but a concrete example still has to justify the lift."
+    ],
+    "terms": [
+      "agent",
+      "enterprise",
+      "worker",
+      "team",
+      "leverage",
+      "automation",
+      "bold",
+      "platform"
+    ],
+    "visual": "Three founders sit together before a dark interface shows systems being assembled.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463611328104980480",
+    "platform": "LinkedIn",
+    "productUrl": "https://hessian.sh",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/hessian-launch-5dfdce"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQE4pbCXqWOb1A/videocover-high/B56Z5QS.e7GoBM-/0/1779463615064?e=2147483647&v=beta&t=vMmFhO0kKjvxoFB2TtYZGSyJ2HIKpUuQHbTK2x28C34",
+    "posterAt": 1.5,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463611328104980480?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "analogy"
+      ],
+      "cue": "operate like a team of a hundred",
+      "move": "A comparison of one worker to a team needs a common job on both sides. Choose one piece of work and say what that person can now finish.",
+      "caveat": "The opening gives the team size but no task, baseline or measured improvement. The comparison is an ambition.",
+      "recommendedExample": false
+    }
+  },
+  {
+    "id": "hypercubic-launch-492e83",
+    "date": "2026-05-21",
+    "duration": 114.409002,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/hypercubic-launch-492e83",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQF3VWeMkT7Tqw/mp4-640p-30fp-crf28/B4EZ5LdJmFGwBo-/0/1779382424347?e=2147483647&v=beta&t=wAuE6kYRmhaFJp4b6mBlnLhrhR4g2I3DhKjMuvwCdHI",
+    "poster": "/art/frames/hypercubic-launch-492e83.webp",
+    "company": "Hypercubic",
+    "launch": "Hyperloop",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 7.48,
+        "text": "Hi, I’m Aayush, co-founder and CTO of Hypercubic, and today I’m excited to unveil Hyperloop."
+      },
+      {
+        "start": 7.48,
+        "end": 12.94,
+        "text": "Hyperloop marks the culmination of everything we’ve been working on since starting Hypercubic."
+      },
+      {
+        "start": 12.94,
+        "end": 21.54,
+        "text": "Traditionally, mainframe modernization has been a very labor-intensive process, with timelines that often stretch more than five years."
+      }
+    ],
+    "hookEnd": 21.54,
+    "line": "Hi, I’m Aayush, co-founder and CTO of Hypercubic, and today I’m excited to unveil Hyperloop. Hyperloop marks the culmination of everything we’ve been working on since starting Hypercubic. Traditionally, mainframe modernization has been a very labor-intensive process, with timelines that often stretch more than five years.",
+    "pattern": "Product reveal",
+    "sector": "Developer tools",
+    "take": "The founder sounds comfortable on camera, but two names arrive before we learn the problem. “More than five years” is the first line a buyer might repeat to a colleague.",
+    "read": "The founder sounds comfortable on camera, but two names arrive before we learn the problem. “More than five years” is the first line a buyer might repeat to a colleague.",
+    "fix": "Try opening on the five-year timeline. Introduce Aayush when the viewer wants to know who can change it.",
+    "scores": [
+      4,
+      4,
+      3,
+      2,
+      3,
+      3
+    ],
+    "reasons": [
+      "Once mainframe modernization arrives, the viewer knows what kind of project this is.",
+      "A project lasting years commits people and money for a long time.",
+      "The timeline puts a checkable detail behind “labor-intensive.”",
+      "The first two sentences ask the viewer to care about a name they just met.",
+      "A founder introduction can work with existing users. Strangers wait longer for the problem.",
+      "The five-year detail supplies a real reason to watch the upcoming reveal."
+    ],
+    "terms": [
+      "mainframe",
+      "software",
+      "modernization",
+      "timeline",
+      "enterprise",
+      "founder",
+      "introduction",
+      "legacy"
+    ],
+    "visual": "Aayush Naik introduces the product from a desk. His name and role appear on screen.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463270613554491392",
+    "platform": "LinkedIn",
+    "productUrl": "https://www.hypercubic.ai/",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/hypercubic-launch-492e83"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D4E05AQF3VWeMkT7Tqw/videocover-high/B4EZ5LdJmFGwBQ-/0/1779382411797?e=2147483647&v=beta&t=R9xECWzae32s7SqhgFUqKs3tsaLPkGPpGvOu_RPS76k",
+    "posterAt": 3.25,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463270613554491392?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "introduction"
+      ],
+      "cue": "timelines that often stretch more than five years",
+      "move": "A founder can establish why they have standing to speak. Put the time-consuming job close enough to that introduction for a new viewer to care.",
+      "caveat": "Five years describes the old process. The passage offers no Hyperloop completion time, and the useful number arrives after two introductory sentences.",
+      "recommendedExample": false
+    }
+  },
+  {
+    "id": "voquill-launch-367795",
+    "date": "2026-05-21",
+    "duration": 86.229002,
+    "views": null,
+    "directory": "https://www.launchtape.com/v/voquill-launch-367795",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQFhSS_JtFU6Dg/mp4-720p-30fp-crf28/B56Z5JRom_IYB8-/0/1779345837747?e=2147483647&v=beta&t=czdf3SssRT2N3li1ovp08XLXVAEQWz5Fyxr4qQVqMBY",
+    "poster": "/art/frames/voquill-launch-367795.webp",
+    "company": "Voquill",
+    "launch": "Pathology reporting",
+    "time": 0,
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 3.28,
+        "text": "Behind every cancer patient is a pathologist."
+      },
+      {
+        "start": 3.28,
+        "end": 10.44,
+        "text": "They examine the cells, the tissue, the history, everything needed to make the diagnosis."
+      },
+      {
+        "start": 10.44,
+        "end": 13.8,
+        "text": "And then they have to write the report,"
+      },
+      {
+        "start": 13.8,
+        "end": 22.58,
+        "text": "filling out synoptics, managing formatting, finding the right template, making sure every required field is captured."
+      }
+    ],
+    "hookEnd": 22.58,
+    "line": "Behind every cancer patient is a pathologist. They examine the cells, the tissue, the history, everything needed to make the diagnosis. And then they have to write the report, filling out synoptics, managing formatting, finding the right template, making sure every required field is captured.",
+    "pattern": "Problem-first",
+    "sector": "Healthtech",
+    "take": "The first sentence puts a person behind the diagnosis. Then you hear what fills the rest of their day. “Finding the right template” is an ordinary irritation in a job most viewers have never seen.",
+    "read": "The first sentence puts a person behind the diagnosis. Then you hear what fills the rest of their day. “Finding the right template” is an ordinary irritation in a job most viewers have never seen.",
+    "fix": "For a shorter cut, keep the diagnostic work and one reporting chore. That pair carries the shift from care to paperwork.",
+    "scores": [
+      5,
+      4,
+      5,
+      4,
+      4,
+      4
+    ],
+    "reasons": [
+      "Even a viewer who has never met a pathologist can follow the switch from diagnosis to documentation.",
+      "The specialist has to fill a report after examining the case. The passage names that extra work but gives no time or patient outcome.",
+      "Tissue, templates and required fields give both halves of the job detail.",
+      "The contrast raises a natural question about which part a tool could help with.",
+      "Following one profession through its work makes a software problem feel human.",
+      "A named reporting chore sets up a clear demo. How the software handles that chore comes afterward."
+    ],
+    "terms": [
+      "healthcare",
+      "lab",
+      "pathology",
+      "report",
+      "paperwork",
+      "time",
+      "documentation",
+      "workflow"
+    ],
+    "visual": "The film moves from a patient conversation to a pathologist, tissue imagery and a reporting screen.",
+    "source": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7463117171871875072",
+    "platform": "LinkedIn",
+    "productUrl": "https://voquill.com/",
+    "discoveryUrls": [
+      "https://www.launchtape.com/v/voquill-launch-367795"
+    ],
+    "snapshot": null,
+    "statsUrl": null,
+    "statsSource": null,
+    "transcriptSource": "Full source film transcribed using Groq Whisper large-v3. Opening compared with publisher-hosted captions.",
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "credit": "Original post linked. Production attribution unconfirmed for this exact film.",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQFhSS_JtFU6Dg/videocover-high/B56Z5JRom_IYBM-/0/1779345828813?e=2147483647&v=beta&t=PEjqSHl3X8tglP5axzSyYaGdDsdRjFYUdIVK4Ddz5Tg",
+    "posterAt": 7.1,
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7463117171871875072?collapsed=1",
+    "gradingMethod": "editorial",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "symptoms",
+        "contrast"
+      ],
+      "cue": "finding the right template, making sure every required field is captured",
+      "move": "Follow the person from their main responsibility into the paperwork it creates. Keep one chore concrete enough for a stranger to picture.",
+      "caveat": "The report chores are explicit. The opening gives no measured time loss, effect on patients or clinical outcome.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "date": "2026-05-18",
+    "views": null,
+    "snapshot": null,
+    "statsSource": null,
+    "statsUrl": null,
+    "source": "https://www.linkedin.com/posts/shubhranshu-shekhar-dash-529421278_we-are-launching-opendirectory-by-varnan-activity-7462047810280984577-Aoxy",
+    "sourcePostId": "li-activity-7462047810280984577",
+    "sourceMediaId": "linkedin:D5605AQGRnVe7HR87-Q",
+    "platform": "LinkedIn",
+    "directory": "https://varnan.tech/case-studies/how-opendirectory-hit-10-000-npm-downloads-and-350-github-stars-in-one-month-from-scratch",
+    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQGRnVe7HR87-Q/mp4-720p-30fp-crf28/B56Z46E5wjIsB8-/0/1779090829008?e=2147483647&v=beta&t=omYdzwBjIoqIl0BAZWfM1khbxDL1SJaa2meoDCiAKes",
+    "posterSource": "https://media.licdn.com/dms/image/v2/D5605AQGRnVe7HR87-Q/videocover-high/B56Z46E5wjIsBM-/0/1779090825715?e=2147483647&v=beta&t=dlBWp6faTJItCzYfiiDahOovXoY8pHSgDtCvOOh8aY0",
+    "productUrl": "https://www.opendirectory.dev/",
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7462047810280984577?collapsed=1",
+    "duration": 55.613,
+    "id": "opendirectory",
+    "company": "OpenDirectory",
+    "launch": "Open-source GTM skills",
+    "pattern": "Problem-first",
+    "sector": "Marketing",
+    "posterAt": 1.25,
+    "take": "“Dumb at marketing” sounds like a dare. Then the narrator reads back the stuff you’ve probably deleted from your own drafts. By the time the directory appears, you know what you’d use it to fix.",
+    "fix": "Show one of those cringe emails long enough to read it. Then run the same brief with a skill and let the first sentence do the selling.",
+    "scores": [
+      4,
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "reasons": [
+      "“Cringe emails” makes sense even if you’ve never heard of a GTM skill.",
+      "The line identifies copy that sounds recognizably machine-written. A reader’s reaction or a lost sale remains possible rather than observed.",
+      "The opening names three writing failures and puts a number on the skills in the directory.",
+      "Calling someone’s agent dumb earns a few seconds to make the case.",
+      "The little figure smashing the word MARKETING sells the insult before the narrator lists examples.",
+      "You get a named fix and a sense of how it fits your workflow. A better email would finish the argument."
+    ],
+    "terms": [
+      "marketing",
+      "go-to-market",
+      "GTM",
+      "agent skills",
+      "copywriting",
+      "email",
+      "founders",
+      "open source",
+      "generic copy",
+      "positioning",
+      "content"
+    ],
+    "visual": "An orange block figure swings a hammer at the word MARKETING. The video cuts to an agent drafting copy, then to the OpenDirectory logo.",
+    "credit": "Published by Shubhranshu Shekhar Dash. Varnan documents the film in its OpenDirectory case study.",
+    "transcriptSource": "Full LinkedIn source film transcribed with Groq Whisper large-v3. Opening wording checked against the published caption track and frames.",
+    "read": "“Dumb at marketing” sounds like a dare. Then the narrator reads back the stuff you’ve probably deleted from your own drafts. By the time the directory appears, you know what you’d use it to fix.",
+    "time": 0,
+    "hookEnd": 18.82,
+    "gradingMethod": "editorial",
+    "line": "Your AI agent is genuinely dumb at marketing. It writes cringe emails, recycles generic copy, and spits out enterprise jargons that everyone knows is AI. That’s why we built OpenDirectory, an open-source hub of 50-plus GTM skills built for the agents you already use every day.",
+    "discoveryUrls": [
+      "https://varnan.tech/case-studies/how-opendirectory-hit-10-000-npm-downloads-and-350-github-stars-in-one-month-from-scratch"
+    ],
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 2.52,
+        "text": "Your AI agent is genuinely dumb at marketing."
+      },
+      {
+        "start": 2.52,
+        "end": 9.9,
+        "text": "It writes cringe emails, recycles generic copy, and spits out enterprise jargons that everyone knows is AI."
+      },
+      {
+        "start": 9.9,
+        "end": 18.82,
+        "text": "That’s why we built OpenDirectory, an open-source hub of 50-plus GTM skills built for the agents you already use every day."
+      }
+    ],
+    "poster": "/art/frames/opendirectory.webp",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "symptoms",
+        "narrowing"
+      ],
+      "cue": "It writes cringe emails, recycles generic copy",
+      "move": "After the insult, name the outputs that made you say it. The audience can compare those examples with the drafts they have deleted themselves.",
+      "caveat": "Fifty-plus counts available skills. It offers no measure of how a particular email improves after using one.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "date": "2026-09-23",
+    "views": 132784,
+    "snapshot": "2026-11-24",
+    "statsSource": "X post snapshot via FxTwitter",
+    "statsUrl": "https://api.fxtwitter.com/status/2102793660278374863",
+    "source": "https://x.com/polarbrowser/status/2102793660278374863",
+    "sourcePostId": "2102793660278374863",
+    "sourceMediaId": "x:2102793604703866880",
+    "platform": "X",
+    "directory": "https://www.launchvideo.com/directory/polar-browser-2-2",
+    "video": "https://video.twimg.com/amplify_video/2102793604703866880/vid/avc1/1280x720/my-oxT1AljLnb08z.mp4?tag=29",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2102793604703866880/img/wTxttmyutz3bNJB8.jpg",
+    "productUrl": "https://polarbrowser.com/",
+    "embedUrl": null,
+    "duration": 38.037,
+    "id": "polar-for-gtm",
+    "company": "Polar Browser",
+    "launch": "Polar for GTM",
+    "pattern": "Demonstration",
+    "sector": "Marketing",
+    "posterAt": 6.4,
+    "take": "You could copy that prompt and try it yourself. Fifty companies, one country, sixty days. Those constraints give the viewer a fair way to judge the sheet when it appears.",
+    "fix": "Zoom in on one row and its funding source. The viewer can already see a long list. One checkable result would make the demo stick.",
+    "scores": [
+      5,
+      3,
+      5,
+      4,
+      5,
+      5
+    ],
+    "reasons": [
+      "A list of recently funded companies is a clear job, even outside a sales team.",
+      "The research looks tedious. The film leaves the cost of doing it by hand up to you.",
+      "Fifty startups, one market and a sixty-day window define what counts as a result.",
+      "You want to see whether one prompt can actually fill that sheet.",
+      "The typed request, live browsing and spreadsheet follow the same chain as the narration.",
+      "The sheet appears before the film moves on to the next use case."
+    ],
+    "terms": [
+      "marketing",
+      "go-to-market",
+      "GTM",
+      "sales",
+      "prospecting",
+      "outbound",
+      "funding news",
+      "account research",
+      "lead generation",
+      "spreadsheet",
+      "browser",
+      "demonstration"
+    ],
+    "visual": "A prompt appears in a browser window. Funding news scrolls by before the screen switches to a table of companies.",
+    "credit": "Published by Polar Browser. Production attribution unconfirmed for this exact film.",
+    "transcriptSource": "Full source film transcribed with Groq Whisper large-v3. The spoken request and result were checked against the opening screen recording.",
+    "read": "You could copy that prompt and try it yourself. Fifty companies, one country, sixty days. Those constraints give the viewer a fair way to judge the sheet when it appears.",
+    "time": 0,
+    "hookEnd": 12.98,
+    "gradingMethod": "editorial",
+    "line": "This list started with one prompt. Find 50 US startups that raised money in the last 60 days. Polar browses funding news, researches the companies, and puts the details into your sheet.",
+    "discoveryUrls": [
+      "https://www.launchvideo.com/directory/polar-browser-2-2"
+    ],
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 2.34,
+        "text": "This list started with one prompt."
+      },
+      {
+        "start": 2.34,
+        "end": 6.98,
+        "text": "Find 50 US startups that raised money in the last 60 days."
+      },
+      {
+        "start": 6.98,
+        "end": 12.98,
+        "text": "Polar browses funding news, researches the companies, and puts the details into your sheet."
+      }
+    ],
+    "poster": "/art/frames/polar-for-gtm.webp",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "demonstration",
+        "task"
+      ],
+      "cue": "Find 50 US startups that raised money in the last 60 days.",
+      "move": "Give the demo a request with clear boundaries and show its output. A viewer can check whether the result answers the same request.",
+      "caveat": "The sheet makes the output visible. Confirming all 50 funding events and their dates would take a separate source check.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "date": "2026-03-24",
+    "views": 4556476,
+    "snapshot": "2026-11-24",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "statsUrl": "https://api.fxtwitter.com/status/2036474296353411290",
+    "source": "https://x.com/anvisha/status/2036474296353411290",
+    "sourcePostId": "2036474296353411290",
+    "sourceMediaId": "x:2036474107534209024",
+    "platform": "X",
+    "directory": "https://shownmedia.com/",
+    "video": "https://video.twimg.com/amplify_video/2036474107534209024/vid/avc1/1280x720/hVmxdFVAaREnKyMX.mp4?tag=14",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2036474107534209024/img/1j7cjT2Qrtiqj6qA.jpg",
+    "productUrl": "https://moda.app/",
+    "embedUrl": null,
+    "duration": 104.021,
+    "id": "moda-design-agent",
+    "company": "Moda",
+    "launch": "Design agent",
+    "pattern": "Bold claim",
+    "sector": "Marketing",
+    "posterAt": 2.45,
+    "take": "The number buys attention. The deck buys understanding. A founder talking about humans and agents working together could mean almost anything until you see the editable design next to her.",
+    "fix": "Get the rough deck on screen while she’s still saying the funding number. Give people who don’t follow investors a reason to stay.",
+    "scores": [
+      4,
+      2,
+      4,
+      3,
+      4,
+      4
+    ],
+    "reasons": [
+      "Slide decks and animations give “design platform” a concrete meaning.",
+      "Raising money matters to the company. The viewer’s own design headache arrives later.",
+      "The amount, investors and deliverables are specific. “First” would need a comparison.",
+      "The amount gets attention. The line about working together leaves a question about who does what.",
+      "The funding counter and investor logos suit the announcement, then the split screen gets you into the product.",
+      "A deck and a prompt box appear as she names the output. The detailed before-and-after comes next."
+    ],
+    "terms": [
+      "marketing",
+      "design",
+      "brand",
+      "creative",
+      "slide deck",
+      "presentation",
+      "marketing assets",
+      "pitch deck",
+      "brand design",
+      "design agent",
+      "funding",
+      "launch"
+    ],
+    "visual": "The funding number counts up over the founder. Investor logos give way to a split screen with a slide deck and then a Moda prompt.",
+    "credit": "Published by Anvisha Pai. Shown Media features the launch film in its portfolio.",
+    "transcriptSource": "Full X source film transcribed with Groq Whisper large-v3. Spoken opening checked against the embedded captions, funding counter and on-screen design.",
+    "read": "The number buys attention. The deck buys understanding. A founder talking about humans and agents working together could mean almost anything until you see the editable design next to her.",
+    "time": 0,
+    "hookEnd": 19.38,
+    "gradingMethod": "editorial",
+    "line": "We just raised $7.5 million from General Catalyst and the founder of Dropbox to build the first design platform that allows agents and humans to work together. All it takes is one prompt, and you and your agents can create slide decks, marketing assets, animations, and more.",
+    "discoveryUrls": [
+      "https://shownmedia.com/"
+    ],
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 11.5,
+        "text": "We just raised $7.5 million from General Catalyst and the founder of Dropbox to build the first design platform that allows agents and humans to work together."
+      },
+      {
+        "start": 11.5,
+        "end": 19.38,
+        "text": "All it takes is one prompt, and you and your agents can create slide decks, marketing assets, animations, and more."
+      }
+    ],
+    "poster": "/art/frames/moda-design-agent.webp",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "commitment",
+        "task"
+      ],
+      "cue": "We just raised $7.5 million",
+      "move": "Name the funding in one breath, then point to an artifact the buyer can make. Let the deck become the reason to keep watching.",
+      "caveat": "The funding figure concerns the company. It cannot establish design quality or support the claim that this is the first such platform.",
+      "recommendedExample": true
+    }
+  },
+  {
+    "date": "2025-10-07",
+    "views": 5326491,
+    "snapshot": "2026-11-24",
+    "statsSource": "X post views retrieved via FxTwitter on the snapshot date.",
+    "statsUrl": "https://api.fxtwitter.com/status/1975607272123605484",
+    "source": "https://x.com/alexmdees/status/1975607272123605484",
+    "sourcePostId": "1975607272123605484",
+    "sourceMediaId": "x:1975607159355547648",
+    "platform": "X",
+    "directory": "https://shownmedia.com/",
+    "video": "https://video.twimg.com/amplify_video/1975607159355547648/vid/avc1/1280x720/vZ72xPApei2z-ilV.mp4?tag=14",
+    "posterSource": "https://pbs.twimg.com/amplify_video_thumb/1975607159355547648/img/OeKj_JPy0cuUwhG4.jpg",
+    "productUrl": "https://trymeridian.com/",
+    "embedUrl": null,
+    "duration": 98.752,
+    "id": "meridian-visibility",
+    "company": "Meridian",
+    "launch": "Visibility Engine",
+    "pattern": "Skit-first",
+    "sector": "Marketing",
+    "posterAt": 12.9,
+    "take": "A founder gets interrupted by a text and asks his phone where to buy apology flowers. By the time he mentions brand visibility, you’ve already watched two businesses win the imaginary sale.",
+    "fix": "Keep the apology and the two shop names. Let them carry the point. The line about billions of decisions is the one bit that asks the viewer to take his word for it.",
+    "scores": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5
+    ],
+    "reasons": [
+      "Anyone can follow a last-minute dinner and flower order. The AI search angle lands after the example.",
+      "A recommendation picks where someone spends. The businesses the assistant skips miss that sale.",
+      "Brooklyn, roses and two shop names give the scenario texture. The scale claim has no evidence in this opening.",
+      "A text interrupts the company intro. Now you want to know what happened and why the camera is still rolling.",
+      "The camera cuts to the crew, then back to the founder on his phone. The interruption becomes the demo.",
+      "He admits the scene was staged and explains exactly what it illustrates for a brand."
+    ],
+    "terms": [
+      "marketing",
+      "AI search",
+      "brand visibility",
+      "SEO",
+      "AEO",
+      "answer engine",
+      "recommendation",
+      "shopping",
+      "customer acquisition",
+      "restaurant",
+      "skit",
+      "search"
+    ],
+    "visual": "Alex starts a piece to camera. A message pops up, the camera swings toward the crew, and he asks his phone for flowers and dinner recommendations.",
+    "credit": "Published by Alex Dees. Shown Media features the film in its portfolio.",
+    "transcriptSource": "Full X source film transcribed with Groq Whisper large-v3. The crew interruption and fictional shop names were corrected from the film’s burned-in captions.",
+    "read": "A founder gets interrupted by a text and asks his phone where to buy apology flowers. By the time he mentions brand visibility, you’ve already watched two businesses win the imaginary sale.",
+    "time": 0,
+    "hookEnd": 24.56,
+    "gradingMethod": "editorial",
+    "line": "Hi, I’m Alex, and today… We are still rolling. Yeah, just give me a second. Hey ChatGPT, what’s a nice restaurant in Brooklyn that says “I’m sorry”? And also, where can I buy flowers? Roses at Bloom and Co., then dinner at Le Petit Bistro. Great. Thanks, ChatGPT. That wasn’t real, but you get the point. Every day, billions of decisions are being made by AI, and if AI doesn’t say your brand, you’re losing sales.",
+    "discoveryUrls": [
+      "https://shownmedia.com/"
+    ],
+    "rights": "The original stream stays with its publisher. A local frame illustrates this private preview. Public reuse permission remains unconfirmed.",
+    "openingSegments": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "text": "Hi, I’m Alex, and today…"
+      },
+      {
+        "start": 2.0,
+        "end": 6.14,
+        "text": "We are still rolling. Yeah, just give me a second."
+      },
+      {
+        "start": 6.14,
+        "end": 11.64,
+        "text": "Hey ChatGPT, what’s a nice restaurant in Brooklyn that says “I’m sorry”? And also, where can I buy flowers?"
+      },
+      {
+        "start": 11.64,
+        "end": 16.9,
+        "text": "Roses at Bloom and Co., then dinner at Le Petit Bistro. Great. Thanks, ChatGPT."
+      },
+      {
+        "start": 16.9,
+        "end": 24.56,
+        "text": "That wasn’t real, but you get the point. Every day, billions of decisions are being made by AI, and if AI doesn’t say your brand, you’re losing sales."
+      }
+    ],
+    "poster": "/art/frames/meridian-visibility.webp",
+    "scoreSource": "AI-assisted editorial review of the opening words and visible sequence, 28 Nov 2026.",
+    "scoringVersion": "editorial-2026-11-28",
+    "editorialAnnotation": {
+      "techniqueIds": [
+        "scenario",
+        "reversal"
+      ],
+      "cue": "what’s a nice restaurant in Brooklyn that says “I’m sorry”?",
+      "move": "Give the speaker a believable reason to buy something now. Let the assistant pick a business before you explain why that choice matters to a brand.",
+      "caveat": "The narrator identifies the exchange as staged. The two recommendations illustrate a route to a sale and provide no observed conversion or market-wide count.",
+      "recommendedExample": true
+    }
+  }
+]

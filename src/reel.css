@@ -1,0 +1,107 @@
+/* A shared outer edge for the archive, booking banner and footer. */
+:root {
+  --shell-width: min(calc(100% - 64px), 1190px);
+}
+.reel-page {
+  position: relative;
+  isolation: isolate;
+}
+.film-environment {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.82;
+  mask-image: linear-gradient(
+    90deg,
+    #000 0%,
+    #000 13%,
+    #0008 24%,
+    transparent 34%,
+    transparent 67%,
+    #000a 79%,
+    #000 88%
+  );
+  filter: saturate(0.73);
+}
+.film-environment canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.reel-control {
+  position: absolute;
+  z-index: 1;
+  top: 13px;
+  right: max(calc((100% - 1190px) / 2), 32px);
+  display: grid;
+  place-items: center;
+  background: #fffaf2e8;
+  border: 1px solid #bea6848c;
+  border-radius: 50%;
+  width: 29px;
+  height: 29px;
+  color: #62503c;
+}
+.topbar {
+  position: relative;
+  z-index: 2;
+  background: #fdfdfbf5;
+}
+.reel-page .intro {
+  position: relative;
+}
+.reel-page .examples.hx-gallery,
+.reel-page .film-invite,
+.reel-page .method,
+body #root > footer {
+  width: var(--shell-width);
+  margin-inline: auto;
+}
+.reel-page .film-invite {
+  border-radius: 20px;
+}
+.reel-page + footer,
+.reel-page .method {
+  background-color: #fdfdfb;
+}
+@media (max-width: 899px) {
+  :root {
+    --shell-width: calc(100% - 36px);
+  }
+  .reel-control {
+    right: 18px;
+  }
+  .film-environment {
+    opacity: 0.57;
+    mask-image: linear-gradient(
+      90deg,
+      #000 1%,
+      transparent 21%,
+      transparent 76%,
+      #000 98%
+    );
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --shell-width: calc(100% - 24px);
+  }
+  .film-environment {
+    opacity: 0.49;
+    mask-image: linear-gradient(
+      90deg,
+      #000 0%,
+      transparent 15%,
+      transparent 82%,
+      #000 100%
+    );
+  }
+  .reel-control {
+    top: 6px;
+    right: 9px;
+    width: 24px;
+    height: 24px;
+  }
+}

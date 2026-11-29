@@ -1,0 +1,21 @@
+{
+  "reversal": {"label":"Comic reversal","definition":"Set up one expectation, then let a line or action break it.","forms":["Skit-first","Confession"],"problems":["buried opening","repetition"]},
+  "commitment": {"label":"Quantified commitment","definition":"Put a number next to an actual decision, investment or deadline.","forms":["Number-first","Bold claim"],"problems":["vague claim","empty announcement"]},
+  "contrast": {"label":"Functional contrast","definition":"Set two closely related actions side by side so the difference explains the product.","forms":["Contrast","Problem-first"],"problems":["unclear reference","repetition"]},
+  "task": {"label":"Concrete task","definition":"Give the listener one job they can picture someone doing.","forms":["Demonstration"],"problems":["vague claim","missing action","empty announcement"]},
+  "question": {"label":"Question and answer","definition":"Ask a question, then use the response to reveal the next piece of the premise.","forms":["Question"],"problems":["buried opening","repetition"]},
+  "repetition": {"label":"Purposeful repetition","definition":"Repeat a word or sentence shape so a rule, sequence or final change is easier to follow.","forms":["Contrast"],"problems":["unclear reference","repetition"]},
+  "analogy": {"label":"Familiar comparison","definition":"Explain a new idea through an object, action or system the audience already knows.","forms":["Analogy"],"problems":["unclear reference"]},
+  "narrowing": {"label":"Broad idea to one case","definition":"Move from a category or big claim to one example that someone could recognize.","forms":["Bold claim","Problem-first"],"problems":["vague claim","empty announcement","missing action"]},
+  "sequence": {"label":"Cause and consequence","definition":"Follow one event through the steps that produce a meaningful outcome.","forms":["Problem-first"],"problems":["unearned promise","unclear reference"]},
+  "symptoms": {"label":"Recognizable symptoms","definition":"Name the specific signs or chores through which someone experiences a problem.","forms":["Problem-first"],"problems":["vague claim","empty announcement"]},
+  "demonstration": {"label":"Input to output","definition":"Connect an identifiable input or instruction to the result the viewer can inspect.","forms":["Demonstration"],"problems":["missing action","unearned promise","vague claim"]},
+  "scenario": {"label":"Worked scenario","definition":"Follow a person making a particular choice, then connect that choice to the product.","forms":["Skit-first","Demonstration"],"problems":["unclear reference","missing action"]},
+  "introduction": {"label":"Speaker introduction","definition":"Have the speaker give their name and, when relevant, identify their role so the audience knows who is speaking.","forms":["Introduction","Product reveal"],"problems":[]},
+  "anecdote": {"label":"Personal anecdote","definition":"Start with an incident the speaker experienced. A specific moment gives the listener a way into the larger topic.","forms":["Confession","Direct statement"],"problems":["empty announcement","buried opening"]},
+  "open-question": {"label":"Unanswered question","definition":"Pose a question and leave the answer for a later beat. The audience can name what it is waiting to learn.","forms":["Question"],"problems":["buried opening"]},
+  "reveal": {"label":"Direct announcement","definition":"Name what just launched or changed so the audience can immediately identify the news.","forms":["Product reveal","Introduction"],"problems":["unclear reference"]},
+  "scene": {"label":"Scene or dialogue","definition":"Enter a situation through an exchange or an action already in progress. The listener works out what is happening from the scene.","forms":["Skit-first"],"problems":["buried opening","empty announcement"]},
+  "assertion": {"label":"Stated premise","definition":"State the central idea directly and give the rest of the film a claim to explain or support.","forms":["Direct statement","Bold claim"],"problems":["buried opening"]},
+  "no-clear-move": {"label":"Insufficient opening evidence","definition":"The available words are fragmentary or too ambiguous to identify a reusable opening technique.","forms":[],"problems":[]}
+}

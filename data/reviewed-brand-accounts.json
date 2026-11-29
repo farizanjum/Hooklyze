@@ -1,0 +1,42 @@
+{
+  "Aurus": {
+    "account": "aurus",
+    "evidence": "https://www.launchvideo.com/directory/aurus",
+    "image": "https://pbs.twimg.com/profile_images/1982094271042797568/1PRgmcxc_bigger.jpg"
+  },
+  "FutureClinic": {
+    "account": "futureclinic",
+    "evidence": "https://www.launchvideo.com/directory/futureclinic",
+    "image": "https://pbs.twimg.com/profile_images/2069130170317844480/GneiOjhF_bigger.jpg"
+  },
+  "MTS (Monitor The Situation)": {
+    "account": "mtslive",
+    "evidence": "https://www.launchvideo.com/directory/mts",
+    "image": "https://pbs.twimg.com/profile_images/2057947669281263616/aovpVL4b_bigger.jpg"
+  },
+  "Origin Financial": {
+    "account": "useorigin",
+    "evidence": "https://www.launchvideo.com/directory/origin-financial",
+    "image": "https://pbs.twimg.com/profile_images/1851684618044608513/wKnJdfjx_bigger.jpg"
+  },
+  "Paradev": {
+    "account": "paradevai",
+    "evidence": "https://www.launchvideo.com/directory/paradev",
+    "image": "https://pbs.twimg.com/profile_images/1992683207272415232/ems8dPRw_bigger.jpg"
+  },
+  "SOTA Wives": {
+    "account": "sotawives",
+    "evidence": "https://www.launchvideo.com/directory/sota-wives-episode-1",
+    "image": "https://pbs.twimg.com/profile_images/2104758635343892480/x_AVkMhT_bigger.jpg"
+  },
+  "Tenor": {
+    "account": "trytenor",
+    "evidence": "https://www.launchvideo.com/directory/tenor",
+    "image": "https://pbs.twimg.com/profile_images/2080732555238858752/6NAEgQoJ_bigger.jpg"
+  },
+  "The Method": {
+    "account": "themethodshow",
+    "evidence": "https://www.launchvideo.com/directory/the-method",
+    "image": "https://pbs.twimg.com/profile_images/2119320037664428032/Gi4-AUAk_bigger.jpg"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lab-offline", "control": true, "sector": "Physical access", "expect": "keep",
+    "strong": "Your badge still opens the lab when the network goes down.",
+    "brief": "A lab's offline badge reader checks locally cached permissions when its network connection drops.",
+    "evidence": ["A badge with current access can still open the lab during a network outage."],
+    "whyStrong": "A person, familiar action and concrete failure condition land in one short line.",
+    "checks": [["badge"], ["lab"], ["network", "offline"]]
+  },
+  {
+    "id": "credential-rotation", "control": true, "sector": "Security", "expect": "rewrite",
+    "strong": "Keeping credentials safe just got a whole lot better.",
+    "brief": "Relay Lock revokes a departing contractor's credentials when their last shift ends.",
+    "evidence": ["The credential service reads the contractor's final shift time and revokes access when that shift ends."],
+    "whyStrong": "The draft omits both the person and the revocation event from its brief. A better first line should give the listener an observable change.",
+    "checks": [["contractor", "shift"], ["revoke", "access", "credential", "lock", "expire", "key", "log in"]]
+  },
+  {
+    "id": "transit-wrist", "control": true, "sector": "Transit accessibility", "expect": "keep",
+    "strong": "The speaker announces every stop. My wrist tells me which one is mine.",
+    "brief": "A transit wristband vibrates when the rider's chosen stop approaches.",
+    "evidence": ["A rider sets their stop before a journey and receives a vibration as it approaches."],
+    "whyStrong": "A literal announcement supplies context, then the wrist introduces a specific, personal surprise.",
+    "checks": [["speaker"], ["wrist"], ["stop"]]
+  },
+  {
+    "id": "print-gap", "control": true, "sector": "Manufacturing", "expect": "rewrite",
+    "strong": "There's a better way to manage the prints coming off your line.",
+    "brief": "A camera spots missing lot codes on printed food labels and stops the press.",
+    "evidence": ["The camera checks each label for a lot code. A missing code triggers the press stop."],
+    "whyStrong": "Prints and line vaguely establish the domain. The missing code or stopped press supplies the specific scene.",
+    "checks": [["lot code", "batch code", "missing code", "lot number"], ["press", "label", "print"]]
+  }
+]

@@ -1,0 +1,46 @@
+.product-identity {
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  align-items: center;
+  gap: 9px;
+  vertical-align: middle;
+}
+
+.product-identity .product-identity__mark {
+  display: block;
+  flex: 0 0 auto;
+  width: 33px;
+  height: 33px;
+  object-fit: contain;
+}
+
+.product-identity__copy {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  text-align: left;
+}
+
+.product-identity__name {
+  color: inherit;
+  font: inherit;
+  font-weight: 770;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.product-identity__domain {
+  color: #635f57;
+  font: 500 10px/1.22 "Geist Mono", monospace;
+  overflow-wrap: anywhere;
+}
+
+.product-identity--compact {
+  gap: 6px;
+}
+
+.product-identity--compact .product-identity__mark {
+  width: 23px;
+  height: 23px;
+}

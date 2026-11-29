@@ -1,0 +1,61 @@
+.hx-empty {
+  --letter-orange: #f87920;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: clamp(18px, 2.4vw, 36px) 8px clamp(24px, 3vw, 44px);
+  text-align: center;
+}
+.archive-letter-scene {
+  display: block;
+  width: clamp(158px, 18vw, 218px);
+  max-width: 100%;
+  pointer-events: none;
+}
+.hx-empty h3 {
+  margin: 7px 0 1px;
+  color: #f2ebe1;
+  font: italic 400 clamp(28px, 3vw, 41px)/1.12 Georgia, serif;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+.archive-letter-word, .archive-letter-char { display: inline-block; }
+.archive-letter-invite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: var(--letter-orange);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+.archive-letter-invite:hover, .archive-letter-invite:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.archive-letter-invite:focus-visible { outline: 2px solid var(--letter-orange); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-letter="waiting"] .archive-letter-flap { transform: scaleY(-1); filter: brightness(.82); }
+  [data-letter="waiting"] .archive-letter-pocket,
+  [data-letter="waiting"] .archive-letter-char { opacity: 0; }
+  [data-letter] .archive-reel-reveal { stroke-dasharray: 1; }
+  [data-letter="waiting"] .archive-reel-reveal { stroke-dashoffset: 1; }
+  [data-letter="playing"] .archive-letter-flap { animation: unfold-letter 700ms 140ms cubic-bezier(.35,.04,.25,1) both; }
+  [data-letter="playing"] .archive-letter-pocket { animation: raise-pocket 1ms 505ms both; }
+  [data-letter="playing"] .archive-reel-reveal { animation: unspool-letter 1050ms 690ms cubic-bezier(.35,.1,.28,1) both; }
+  [data-letter="playing"] .archive-letter-char { animation: write-letter 115ms calc(1620ms + var(--letter) * 26ms) both; }
+  @keyframes unfold-letter {
+    0% { transform: scaleY(-1); filter: brightness(.82); }
+    48% { transform: scaleY(.04); filter: brightness(.6); }
+    83% { transform: scaleY(1.035); }
+    100% { transform: scaleY(1); filter: brightness(1); }
+  }
+  @keyframes raise-pocket { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes unspool-letter { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes write-letter { from { opacity: 0; transform: translateY(.08em); } to { opacity: 1; transform: translateY(0); } }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "airtable",
+    "filmId": "airtable-hyperagent",
+    "sector": "Productivity",
+    "aliases": [
+      "airtable",
+      "hyperagent"
+    ],
+    "strong": "We are betting $10 million on 500 builders.",
+    "weak": "We’re excited to announce that we are betting $10 million on 500 builders.",
+    "brief": "Airtable is committing a total of $10 million to a group of 500 builders making AI products.",
+    "evidence": [
+      "The commitment is $10 million across 500 builders."
+    ],
+    "whyStrong": "A financial commitment and headcount make the bet concrete in one breath.",
+    "whyWeak": "Announcement filler delays the same complete claim.",
+    "checks": [
+      [
+        "10 million",
+        "10m",
+        "10,000,000"
+      ],
+      [
+        "500",
+        "five hundred"
+      ],
+      [
+        "builder",
+        "founder",
+        "maker"
+      ]
+    ]
+  },
+  {
+    "id": "password",
+    "filmId": "1password-for-agents",
+    "sector": "Security",
+    "aliases": [
+      "1password",
+      "onepassword"
+    ],
+    "strong": "Your AI agents need access, not your passwords.",
+    "weak": "We are proud to be revolutionizing secure access for agents.",
+    "brief": "1Password for Agents lets a personal AI agent log in to a service without giving the agent the user's password.",
+    "evidence": [
+      "A personal agent can log in and complete a task while 1Password handles the credential."
+    ],
+    "whyStrong": "The contrast names a familiar secret and an immediate access problem.",
+    "whyWeak": "The line gestures at security without showing what changes for the user.",
+    "checks": [
+      [
+        "agent"
+      ],
+      [
+        "password",
+        "credential",
+        "secret",
+        "login",
+        "log in"
+      ]
+    ]
+  },
+  {
+    "id": "water",
+    "filmId": "aquashield-launch-177f95",
+    "sector": "Property technology",
+    "aliases": [
+      "aquashield"
+    ],
+    "strong": "You don’t know this yet, but somewhere in one of your buildings, a water disaster is already forming. It starts small. A crack. A pinhole. Weeks pass, the damage compounds, and by the time it’s visible, it’s already a six-figure event.",
+    "weak": "We’re thrilled to announce an innovative solution for water leaks in your building.",
+    "brief": "AquaShield helps building owners spot a water leak before the damage becomes visible. A small leak can compound over weeks.",
+    "evidence": [
+      "A pipe can begin leaking through a pinhole behind a wall.",
+      "The launch describes damage that can reach a six-figure repair bill."
+    ],
+    "whyStrong": "The first beat traces a pinhole to a repair bill and gives the building owner a reason to care.",
+    "whyWeak": "The category is clear, but the sentence hides the physical problem behind an announcement.",
+    "checks": [
+      [
+        "leak",
+        "pinhole",
+        "water",
+        "pipe",
+        "drip"
+      ],
+      [
+        "pinhole",
+        "crack",
+        "behind",
+        "visible",
+        "weeks",
+        "six figure",
+        "damage",
+        "repair",
+        "hidden",
+        "small",
+        "wall"
+      ]
+    ]
+  },
+  {
+    "id": "directory",
+    "filmId": "opendirectory",
+    "sector": "Marketing",
+    "aliases": [
+      "opendirectory",
+      "varnangtm"
+    ],
+    "strong": "Your AI agent is genuinely dumb at marketing. It writes cringe emails, recycles generic copy, and spits out enterprise jargons that everyone knows is AI.",
+    "weak": "We are changing the game for founders with the power of agent skills.",
+    "brief": "OpenDirectory collects open-source marketing skills for AI agents used by founders. The collection includes skills for email and social copy.",
+    "evidence": [
+      "Founders can use a marketing skill with the agent they already work with.",
+      "An agent can use a skill to help write launch email copy."
+    ],
+    "whyStrong": "A blunt stand is immediately backed by recognizable writing failures.",
+    "whyWeak": "The phrase could introduce almost any founder tool. It leaves the actual writing task out.",
+    "checks": [
+      [
+        "agent",
+        "skill"
+      ],
+      [
+        "email",
+        "copy",
+        "campaign",
+        "social",
+        "newsletter",
+        "subject"
+      ]
+    ]
+  },
+  {
+    "id": "blunt-control",
+    "sector": "Marketing",
+    "control": true,
+    "expect": "keep-or-faithful-extension",
+    "strong": "your ai agent is dumb at marketing",
+    "brief": "The unified home for open-source agent skills designed for founders who hate marketing.",
+    "evidence": [
+      "A collection of high-performance agent skills and CLI utilities to help you build autonomous workflows with precision.",
+      "The unified home for open-source agent skills built for founders who hate marketing.",
+      "Works everywhere you do.",
+      "Popular Agent Skills."
+    ],
+    "whyStrong": "Known user regression. Either keep the exact jab or add a grounded, concrete test while keeping its actor and stance. Generic workflow copy is a failure.",
+    "checks": [
+      [
+        "agent"
+      ],
+      [
+        "marketing"
+      ],
+      [
+        "dumb",
+        "terrible",
+        "bad",
+        "awful",
+        "sucks",
+        "useless",
+        "lousy"
+      ]
+    ]
+  },
+  {
+    "id": "cold-chain-control",
+    "sector": "Food retail",
+    "control": true,
+    "expect": "keep",
+    "strong": "The freezer texted me before the ice cream melted.",
+    "brief": "A freezer monitor sends an SMS to a shop owner when the temperature exceeds the owner’s chosen threshold.",
+    "evidence": [
+      "The owner can check the temperature and alert history. This draft describes the owner's own freezer incident."
+    ],
+    "whyStrong": "Original fictional control. Its surprise has a literal mechanism in the supplied product brief.",
+    "checks": [
+      [
+        "freezer"
+      ],
+      [
+        "text",
+        "sms",
+        "alert"
+      ],
+      [
+        "ice cream"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "hooklyze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "build:cloud": "npm run build && node scripts/build-gallery.mjs && node scripts/refresh-references.mjs && node scripts/build-cloud-data.mjs",
+    "test": "node --test server/*.test.mjs scripts/*.test.mjs",
+    "test:cloud": "node --test cloud/*.test.mjs",
+    "prestart": "node scripts/refresh-references.mjs",
+    "pretest": "node scripts/refresh-references.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist-mono": "^5.3.0",
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@radix-ui/react-popover": "^1.3.1",
+    "@radix-ui/react-select": "^2.4.1",
+    "htmlparser2": "^10.1.0",
+    "lucide-react": "^1.79.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.2.0",
+    "cf": "1.0.0-rc.6",
+    "vite": "^7.3.8"
+  }
+}
